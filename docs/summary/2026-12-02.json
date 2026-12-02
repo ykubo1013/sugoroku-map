@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-02",
+  "flight_count": 1170,
+  "area_count1": 259,
+  "area_count2": 177,
+  "max_flight": "VJT716",
+  "max_altitude": 44650,
+  "focus_info": {
+    "ANA41": {
+      "start_end": "20:05 - 20:25",
+      "ikoma": "20:23"
+    },
+    "JAL139": {
+      "start_end": "20:09 - 20:31",
+      "ikoma": "20:30"
+    }
+  },
+  "map_url": "https://sugo-log.skyrail.tech/?log=2026-12-02&style=custom&center=135.5,34.7&zoom=8"
+}
