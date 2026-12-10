@@ -1,19 +1,19 @@
 {
-  "date": "2026-12-09",
-  "flight_count": 1150,
-  "area_count1": 249,
-  "area_count2": 168,
-  "max_flight": "N1973Y",
-  "max_altitude": 44175,
+  "date": "2026-12-10",
+  "flight_count": 1163,
+  "area_count1": 256,
+  "area_count2": 185,
+  "max_flight": "N688CP",
+  "max_altitude": 44425,
   "focus_info": {
     "ANA41": {
-      "start_end": "20:18 - 20:28",
-      "ikoma": "20:27"
+      "start_end": "20:15 - 20:48",
+      "ikoma": "20:47"
     },
     "JAL139": {
-      "start_end": "記録なし",
-      "ikoma": "記録なし"
+      "start_end": "20:19 - 20:52",
+      "ikoma": "20:50"
     }
   },
-  "map_url": "https://sugo-log.skyrail.tech/?log=2026-12-09&style=custom&center=135.5,34.7&zoom=8"
+  "map_url": "https://sugo-log.skyrail.tech/?log=2026-12-10&style=custom&center=135.5,34.7&zoom=8"
 }
