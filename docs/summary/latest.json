@@ -1,19 +1,19 @@
 {
-  "date": "2026-12-15",
-  "flight_count": 1183,
-  "area_count1": 262,
-  "area_count2": 180,
-  "max_flight": "N588TN",
-  "max_altitude": 44375,
+  "date": "2026-12-16",
+  "flight_count": 1158,
+  "area_count1": 245,
+  "area_count2": 165,
+  "max_flight": "CPA3285",
+  "max_altitude": 44525,
   "focus_info": {
     "ANA41": {
-      "start_end": "19:55 - 20:28",
-      "ikoma": "20:27"
+      "start_end": "20:02 - 20:32",
+      "ikoma": "20:30"
     },
     "JAL139": {
-      "start_end": "20:10 - 20:37",
-      "ikoma": "20:35"
+      "start_end": "20:06 - 20:34",
+      "ikoma": "20:32"
     }
   },
-  "map_url": "https://sugo-log.skyrail.tech/?log=2026-12-15&style=custom&center=135.5,34.7&zoom=8"
+  "map_url": "https://sugo-log.skyrail.tech/?log=2026-12-16&style=custom&center=135.5,34.7&zoom=8"
 }
