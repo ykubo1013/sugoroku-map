@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-18",
+  "flight_count": 1162,
+  "area_count1": 258,
+  "area_count2": 188,
+  "max_flight": "CPA501D",
+  "max_altitude": 44325,
+  "focus_info": {
+    "ANA41": {
+      "start_end": "20:17 - 20:35",
+      "ikoma": "20:33"
+    },
+    "JAL139": {
+      "start_end": "20:10 - 20:27",
+      "ikoma": "20:25"
+    }
+  },
+  "map_url": "https://sugo-log.skyrail.tech/?log=2026-12-18&style=custom&center=135.5,34.7&zoom=8"
+}
