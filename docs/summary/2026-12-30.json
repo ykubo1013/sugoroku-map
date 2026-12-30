@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-30",
+  "flight_count": 780,
+  "area_count1": 132,
+  "area_count2": 91,
+  "max_flight": "N81118",
+  "max_altitude": 44000,
+  "focus_info": {
+    "ANA41": {
+      "start_end": "20:06 - 20:35",
+      "ikoma": "20:33"
+    },
+    "JAL139": {
+      "start_end": "20:10 - 20:40",
+      "ikoma": "20:38"
+    }
+  },
+  "map_url": "https://sugo-log.skyrail.tech/?log=2026-12-30&style=custom&center=135.5,34.7&zoom=8"
+}
